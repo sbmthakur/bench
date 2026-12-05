@@ -55,18 +55,22 @@ on a single RX 7900 XT (20 GB). Unless noted, 32K context and fully GPU-resident
 |---|---|---|---|---|---|
 | Qwen3-Coder-Next (80B MoE)\* | UD-IQ3_XXS | 33/39 (84.6%)† | **9.64**† | 25.1 | 18.24 GiB |
 | Ornith-1.0-9B | UD-Q8_K_XL | 36/39 (92.3%) | **7.88** | 51.6 | 12.97 GiB |
+| Qwen4-35B-A3B (35B MoE)‡ | UD-Q4_K_XL | 36/39 (92.3%) | 6.23 | 44.2 | 17.64 GiB |
 | Ornith-1.0-9B | BF16 | 36/39 (92.3%) | 5.66 | 37.7 | 17.07 GiB |
 | Qwen3.8-27B | UD-Q4_K_XL | 36/39 (92.3%) | 4.69 | 28.0 | 19.06 GiB |
+| Inkling 2 Mini (26B MoE)‡ | UD-Q4_K_XL | 27/39 (69.2%) | 2.95 | 40.2 | 17.34 GiB |
 
 \* 64K context, expert weights of 26/48 layers offloaded to CPU (`--n-cpu-moe 26`).
 † Exercise 4 counts as passing on valid SQL alone, but this model answered it wrongly in all 3
 reps. Requiring the correct value gives 30/39 (76.9%) and 8.77 tasks/min.
+‡ 64K context, partial CPU offload of expert weights (Qwen4: 18/41 layers with `--load-mode none
+--cache-ram 0`; Inkling: 4 layers). See their reports for the settings needed on a 30 GB RAM machine.
 
-No run was truncated by the turn cap. The three dense/small models have a 0.0% overcall rate;
+No run was truncated by the turn cap. Every model except Qwen3-Coder-Next has a 0.0% overcall rate;
 Qwen3-Coder-Next has **33.3%**. It *sent* the email that exercise 8 asks it to draft, in all 3
 reps, to a made-up address with a made-up order number.
 
-**Read the accuracy column with care.** The first three rows all score 92.3%, failing the same
+**Read the accuracy column with care.** Four rows score 92.3%, failing the same
 single exercise the same way (exercise 13, where the model uses the date supplied in the
 system prompt instead of asking for one). Every model tested fails exercise 13. Qwen3-Coder-Next
 is the first to also fail exercises 8 and 4, which is the first time the accuracy axis has
