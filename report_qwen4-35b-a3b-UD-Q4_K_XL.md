@@ -131,9 +131,11 @@ This is the third attempt. The first two were stopped because the server thrashe
 3. **`--n-cpu-moe 18`, no MTP, `--cache-ram 0`: clean.** Page-cache re-reads peaked at
    2 MiB/s across the whole run.
 
-The cause was llama-server's host-RAM prompt cache (`--cache-ram`, default 8192 MiB). It
-fills over many distinct prompts and pushes the mmap'd CPU-side experts out of the page cache
-on a 30 GiB machine. MTP drafting made the effect much worse. Aborted runs and logs are in
+The cause was llama-server's host-RAM prompt cache (`--cache-ram`, capped at 8192 MiB by
+default). It grows with each distinct prompt. It never got near the cap: available memory fell
+only about 1.8 GB over the 18 runs (24.2 to 22.4 GB), and stayed flat with `--cache-ram 0`.
+On a 30 GiB machine that was enough to push the mmap'd CPU-side experts out of the page cache.
+The cache size wasn't logged directly, so the 1.8 GB is inferred from available memory. MTP drafting made the effect much worse. Aborted runs and logs are in
 `~/workspace/evals/qwen4-35b/results/bench-aborted-*`. Full write-up in
 `~/workspace/evals/qwen4-35b/`.
 
@@ -151,7 +153,7 @@ on its own: it keeps thrashing long after the pressure is gone.
 The bench only hit this through the prompt cache. The coding suite hits it from outside the
 server:
 - In the Rust tasks (R1–R4), each attempt gets a fresh reflink copy of a 0.6–3.2 GB build
-  cache, and the agent's `cargo test` reads it cold from disk.
+  cache, and the agent's `cargo test` reads it cold and compiles against it.
 - On 2026-12-04 the coding run (with `--cache-ram 0`) solved 14/14 attempts. Then a
   `cargo test` in R3 at 20:00:49 set off 75 MiB/s of page-cache re-reads that didn't stop. The
   1-minute watchdog stopped the run and it was discarded.
@@ -160,9 +162,13 @@ server:
 - A synthetic conversation growing to 26.5K tokens stayed clean, which ruled out context
   length.
 - The same conversation with one cold `cargo test` of R3 (11 s) alongside it reproduced the
-  problem. Prompt reading fell from about 1,550 to 180–700 tok/s and stayed down for the rest
+  problem. Prompt reading fell from 1,464–1,629 to 179–701 tok/s and stayed down for the rest
   of the conversation.
-- A warm second build barely hurt, which confirmed the cold read as the trigger.
+- A warm second build barely hurt. At the time this looked like the cold file reads were the
+  trigger. A later standalone reproduction (for the upstream llama.cpp report) showed otherwise:
+  reading a 4–8 GiB file, once or twice, barely slowed the model, while holding 14 GiB of
+  ordinary memory for 10 s slowed one turn from 11 s to 180 s. The trigger was most likely the
+  compiler's memory use, which a cold build needs and a warm one mostly skips.
 - llama.cpp had been warning about this at every start:
   `tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance`.
 
@@ -176,10 +182,15 @@ server:
 
 **Verification (same test, same cold build):**
 
-| Turn | `--load-mode mmap` | `--load-mode none` |
+| Turns 2–6, after the build | Prompt reading | Time per turn |
 |---|---|---|
-| 1 (during the build) | 17 tok/s prompt reading, 25 s | 1,421 tok/s, 17 s (gen 29 tok/s: compiler competing for CPU) |
-| 2–6 (after the build) | 180–700 tok/s, 15–36 s per turn | **1,499–1,863 tok/s, 11–12 s per turn** (= no-build baseline) |
+| No build, `--load-mode mmap` (baseline) | 1,464–1,629 tok/s | 11–12 s |
+| Cold build, `--load-mode mmap` | 179–701 tok/s | 15–36 s |
+| Cold build, `--load-mode none` | **1,499–1,863 tok/s** | **11–12 s** |
+
+Turn 1, during the build, isn't comparable between the runs: in the mmap run its prompt was
+already cached from an earlier run (4 new tokens). With `--load-mode none`, turn 1 generated at
+29 tok/s instead of 48 while the compiler competed for CPU cores.
 
 **What this means for this report:** the bench above ran with `--load-mode mmap` plus
 `--cache-ram 0`. Its watchdog log shows page-cache re-reads ≤ 2 MiB/s for the whole run, so

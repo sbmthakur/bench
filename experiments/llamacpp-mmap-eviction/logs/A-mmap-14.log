@@ -1,0 +1,8 @@
+server http://127.0.0.1:8080, MemAvailable 26.5 GiB
+  allocated 14 GiB for 10s
+turn 1  new  5332 tok  pp    29.9 t/s  gen  41.8 t/s  wall  179.9s  refault max  118 mean   45 MiB/s  avail  26.3 GiB
+turn 2  new  4647 tok  pp  1159.3 t/s  gen  45.5 t/s  wall    4.9s  refault max   98 mean   56 MiB/s  avail  26.1 GiB
+turn 3  new  4744 tok  pp  1503.8 t/s  gen  43.7 t/s  wall    4.1s  refault max   97 mean   50 MiB/s  avail  25.9 GiB
+turn 4  new  5564 tok  pp  1546.0 t/s  gen  45.0 t/s  wall    4.7s  refault max   67 mean   43 MiB/s  avail  25.6 GiB
+turn 5  new  4801 tok  pp  1498.0 t/s  gen  44.9 t/s  wall    4.2s  refault max   68 mean   41 MiB/s  avail  25.5 GiB
+turn 6  new  6879 tok  pp  1498.7 t/s  gen  44.1 t/s  wall    5.8s  refault max   65 mean   32 MiB/s  avail  25.3 GiB

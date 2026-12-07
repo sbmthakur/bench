@@ -1,0 +1,20 @@
+server http://127.0.0.1:8080, MemAvailable 26.1 GiB
+prompt   1  new  2688 tok  pp  1236.3 t/s  gen  47.0 t/s  wall    3.5s  refault max   20 mean    9 MiB/s  avail  25.8 GiB
+prompt   2  new  2229 tok  pp  1552.0 t/s  gen  47.2 t/s  wall    2.8s  refault max    7 mean    4 MiB/s  avail  25.5 GiB
+prompt   3  new  2789 tok  pp  1729.5 t/s  gen  46.9 t/s  wall    3.0s  refault max    8 mean    4 MiB/s  avail  25.2 GiB
+prompt   4  new  2814 tok  pp  1735.1 t/s  gen  47.7 t/s  wall    3.0s  refault max    5 mean    3 MiB/s  avail  25.0 GiB
+prompt   5  new  2692 tok  pp  1311.1 t/s  gen  45.8 t/s  wall    3.6s  refault max    6 mean    3 MiB/s  avail  24.7 GiB
+prompt   6  new  4676 tok  pp  1712.8 t/s  gen  45.6 t/s  wall    4.3s  refault max    6 mean    3 MiB/s  avail  24.5 GiB
+prompt   7  new  3339 tok  pp  1419.4 t/s  gen  47.4 t/s  wall    4.2s  refault max    8 mean    4 MiB/s  avail  24.2 GiB
+prompt   8  new  3173 tok  pp  1743.9 t/s  gen  47.7 t/s  wall    3.3s  refault max   25 mean    9 MiB/s  avail  23.9 GiB
+prompt   9  new  2823 tok  pp  1256.0 t/s  gen  43.2 t/s  wall    3.3s  refault max   11 mean    4 MiB/s  avail  23.6 GiB
+prompt  10  new  4166 tok  pp  1518.9 t/s  gen  46.5 t/s  wall    4.4s  refault max   13 mean    7 MiB/s  avail  23.3 GiB
+prompt  11  new  2082 tok  pp  1413.2 t/s  gen  47.1 t/s  wall    2.5s  refault max   26 mean   13 MiB/s  avail  23.0 GiB
+prompt  12  new  2468 tok  pp   781.5 t/s  gen  41.9 t/s  wall    4.7s  refault max   26 mean    9 MiB/s  avail  22.7 GiB
+prompt  13  new  4769 tok  pp   431.1 t/s  gen  46.4 t/s  wall   14.3s  refault max   47 mean   13 MiB/s  avail  22.6 GiB
+prompt  14  new  3061 tok  pp   637.5 t/s  gen  44.8 t/s  wall    6.3s  refault max   76 mean   21 MiB/s  avail  22.3 GiB
+prompt  15  new  2897 tok  pp   338.1 t/s  gen  44.0 t/s  wall   12.0s  refault max  660 mean  147 MiB/s  avail  22.2 GiB
+prompt  16  new  1831 tok  pp   130.4 t/s  gen  42.8 t/s  wall   15.4s  refault max  129 mean   56 MiB/s  avail  22.0 GiB
+prompt  17  new  2236 tok  pp  1305.6 t/s  gen  45.8 t/s  wall    3.3s  refault max   17 mean    6 MiB/s  avail  21.7 GiB
+prompt  18  new  2211 tok  pp  1262.1 t/s  gen  45.5 t/s  wall    3.0s  refault max   26 mean   19 MiB/s  avail  21.4 GiB
+prompt  19  new  2849 tok  pp     8.0 t/s  gen   9.4 t/s  wall  363.8s  refault max  108 mean   53 MiB/s  avail  21.3 GiB
