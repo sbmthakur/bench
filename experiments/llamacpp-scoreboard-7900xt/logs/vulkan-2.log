@@ -1,0 +1,14 @@
+load_backend: loaded RPC backend from /home/shubham/.local/opt/llama-b13043-vulkan/libggml-rpc.so
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon RX 7900 XT (RADV NAVI31) (radv) | uma: 0 | rebar: 1 | fp16: dot2 | bf16: 0 | fp4: 0 | warp size: 64 | shared memory: 65536 | int dot: 1 | matrix cores: KHR_coopmat
+ggml_vulkan: 1 = AMD Ryzen 5 7500X3D 6-Core Processor (RADV RAPHAEL_MENDOCINO) (radv) | uma: 1 | rebar: 1 | fp16: dot2 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 65536 | int dot: 1 | matrix cores: none
+load_backend: loaded Vulkan backend from /home/shubham/.local/opt/llama-b13043-vulkan/libggml-vulkan.so
+load_backend: loaded CPU backend from /home/shubham/.local/opt/llama-b13043-vulkan/libggml-cpu-zen4.so
+| model                          |       size |     params | backend    | ngl |     sm |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -----: | --: | --------------: | -------------------: |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | Vulkan     | 100 |   none |   0 |           pp512 |      3358.47 ± 30.89 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | Vulkan     | 100 |   none |   0 |           tg128 |        133.97 ± 0.04 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | Vulkan     | 100 |   none |   1 |           pp512 |      3510.39 ± 33.67 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | Vulkan     | 100 |   none |   1 |           tg128 |        138.23 ± 0.05 |
+
+build: 6606b17dd (13043)

@@ -1,0 +1,14 @@
+ggml_cuda_init: found 2 ROCm devices (Total VRAM: 43427 MiB):
+  Device 0: AMD Radeon RX 7900 XT, gfx1100 (0x1100), VMM: no, Wave Size: 32, VRAM: 20464 MiB
+  Device 1: AMD Ryzen 5 7500X3D 6-Core Processor, gfx1036 (0x1036), VMM: no, Wave Size: 32, VRAM: 22963 MiB
+load_backend: loaded ROCm backend from /home/shubham/.local/opt/llama-b13043-rocm/libggml-hip.so
+load_backend: loaded RPC backend from /home/shubham/.local/opt/llama-b13043-rocm/libggml-rpc.so
+load_backend: loaded CPU backend from /home/shubham/.local/opt/llama-b13043-rocm/libggml-cpu-zen4.so
+| model                          |       size |     params | backend    | ngl |     sm |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | -----: | --: | --------------: | -------------------: |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | ROCm       |  99 |   none |   0 |           pp512 |      3470.12 ± 42.92 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | ROCm       |  99 |   none |   0 |           tg128 |        130.28 ± 0.04 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | ROCm       |  99 |   none |   1 |           pp512 |       3407.59 ± 7.21 |
+| llama 7B Q4_0                  |   3.56 GiB |     6.74 B | ROCm       |  99 |   none |   1 |           tg128 |        134.36 ± 0.05 |
+
+build: 6606b17dd (13043)
