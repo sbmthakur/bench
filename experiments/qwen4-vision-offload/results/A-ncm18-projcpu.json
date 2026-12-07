@@ -1,0 +1,91 @@
+{
+ "label": "A-ncm18-projcpu",
+ "vision": true,
+ "vram_idle_gib": 18.44,
+ "decode": [
+  {
+   "wall_s": 5.4,
+   "prompt_n": 43,
+   "prompt_s": 0.7,
+   "pp_tok_s": 62,
+   "gen_tok_s": 48.7,
+   "text": "## B-Tree vs. Binary Search Tree\n\nA **Binary Search Tree (BST)** is a binary structure where each node holds at most two children, storing a single key per node. It organizes data hierarchically but can degenerate into a linked list (O(n) operations) if insertions follow sorted order, unless self-balancing mechanisms like AVL or Red-Black trees are used.\n\nA **B-Tree** is a generalized, self-balancing tree designed for systems that read and write large blocks of data, such as databases and file systems. Key differences include:\n\n- **Multiple keys per node**: Each node can contain many keys and have more than two children, controlled by a branching factor.\n- **Balanced by design**: All leaf nodes remain at the same level, guaranteeing O(log n) operations without additional balancing logic.\n- **Optimized for disk I/O**: Nodes are sized to match disk page sizes, minimizing the number of reads needed to traverse the tree.\n\nIn essence, B-trees trade the simplicity of BSTs for superior performance in storage systems where disk access is the bottleneck."
+  },
+  {
+   "wall_s": 6.4,
+   "prompt_n": 41,
+   "prompt_s": 0.3,
+   "pp_tok_s": 127,
+   "gen_tok_s": 49.6,
+   "text": "# Bash Retry Function with Exponential Backoff\n\n```bash\nretry() {\n    local max_attempts=5\n    local delay=1\n    local attempt=1\n\n    while [ $attempt -le $max_attempts ]; do\n        # Run the command passed as arguments\n        if \"$@\"; then\n            return 0  # Success \u2014 exit immediately\n        fi\n\n        echo \"Attempt $attempt/$max_attempts failed. Retrying in ${delay}s...\" >&2\n        sleep \"$delay\"\n        delay=$((delay * 2))  # Exponential backoff: 1, 2, 4, 8, 16\n        attempt=$((attempt + 1))\n    done\n\n    echo \"All $max_attempts attempts failed.\" >&2\n    return 1\n}\n```\n\n## Usage\n\n```bash\n# Basic usage \u2014 pass any command as arguments\nretry curl -s https://example.com\n\n# With a custom command\nretry -- make build\n\n# Check the result\nif retry ping -c 1 8.8.8.8; then\n    echo \"Succeeded!\"\nfi\n```\n\n## How It Works\n\n| Attempt | Wait Time |\n|---------|-----------|\n| 1       | 1s        |\n| 2       | 2s        |\n| 3       | 4s        |\n| 4       | 8s"
+  },
+  {
+   "wall_s": 3.3,
+   "prompt_n": 37,
+   "prompt_s": 0.3,
+   "pp_tok_s": 116,
+   "gen_tok_s": 49.3,
+   "text": "1. **Use `cargo check` during development** to catch errors without performing a full code generation and linking step.\n\n2. **Enable incremental compilation** in your `Cargo.toml` profile (`[profile.dev] incremental = true`) so only changed crates are recompiled.\n\n3. **Split your project into smaller crates** so that unchanged crates can be reused from cache rather than recompiled from scratch.\n\n4. **Use `sccache` or `cargo build --jobs` tuning** to leverage a shared compilation cache across projects and parallelize builds effectively.\n\n5. **Minimize heavy macro usage and deep dependency trees**, since proc macros and transitive dependencies are common sources of compile-time bloat."
+  }
+ ],
+ "image_window": {
+  "wall_s": 9.2,
+  "prompt_n": 1053,
+  "prompt_s": 8.3,
+  "pp_tok_s": 126,
+  "gen_tok_s": 48.3,
+  "text": "The last error shown is **\"slot 0: context shift disabled\"**, which occurred at **14:22:07**, and the context size is **65536**.",
+  "correct": true
+ },
+ "image_full": {
+  "wall_s": 70.5,
+  "prompt_n": 3649,
+  "prompt_s": 69.6,
+  "pp_tok_s": 52,
+  "gen_tok_s": 47.3,
+  "text": "Build number **8812** failed, with an expected value of **5413.65** and an actual value of **5413.64**.",
+  "correct": true
+ },
+ "long_plus_image": {
+  "wall_s": 78.3,
+  "prompt_n": 20083,
+  "prompt_s": 77.5,
+  "pp_tok_s": 259,
+  "gen_tok_s": 45.9,
+  "text": "Build #8812 failed, with an expected value of 5413.65 and an actual value of 5413.64.",
+  "correct": true
+ },
+ "decode_after": [
+  {
+   "wall_s": 4.7,
+   "prompt_n": 43,
+   "prompt_s": 0.3,
+   "pp_tok_s": 128,
+   "gen_tok_s": 49.7,
+   "text": "A B-tree and a binary search tree (BST) differ in several key ways. A BST allows each node to hold at most two children, organizing data in a strict left-less-than/right-greater-than structure. A B-tree, by contrast, is a self-balancing multi-way search tree where each node can contain multiple keys and have many children (determined by the tree's \"order\" or branching factor). This means B-trees are much broader and shallower than BSTs.\n\nThis structural difference makes B-trees especially efficient for disk-based storage systems. Because each node can hold many keys, the number of disk reads needed to locate a value is significantly reduced compared to a BST of similar size. B-trees also maintain balance automatically through node splitting and merging, guaranteeing that all leaf nodes remain at the same depth.\n\nIn summary, while BSTs excel in memory with simple implementations, B-trees are optimized for systems where minimizing access operations\u2014such as databases and file systems\u2014is critical, offering superior performance with large datasets stored on slow-access media."
+  },
+  {
+   "wall_s": 6.3,
+   "prompt_n": 41,
+   "prompt_s": 0.3,
+   "pp_tok_s": 126,
+   "gen_tok_s": 50.2,
+   "text": "# Bash Retry Function with Exponential Backoff\n\n```bash\nretry() {\n    local max_attempts=5\n    local delay=1\n    local attempt=1\n\n    while [ $attempt -le $max_attempts ]; do\n        # Run the command passed as arguments\n        \"$@\" && return 0\n\n        if [ $attempt -lt $max_attempts ]; then\n            echo \"Attempt $attempt/$max_attempts failed. Retrying in ${delay}s...\" >&2\n            sleep \"$delay\"\n            delay=$((delay * 2))   # exponential backoff: 1, 2, 4, 8\n        fi\n\n        attempt=$((attempt + 1))\n    done\n\n    echo \"All $max_attempts attempts failed.\" >&2\n    return 1\n}\n```\n\n## Usage\n\n```bash\n# Basic usage \u2014 pass any command as arguments\nretry curl -s https://example.com\n\n# With a custom command\nretry make build\n\n# Check the exit status\nif retry wget -q https://example.com; then\n    echo \"Success\"\nelse\n    echo \"Failed after all retries\"\nfi\n```\n\n## How It Works\n\n| Attempt | Wait Before Next Retry |\n|---------|----------------------|\n| 1       | 1 second             |\n| 2       | 2 seconds            |\n| 3       | 4 seconds            |\n| 4"
+  }
+ ],
+ "vram_peak_gib": 18.84,
+ "refault_max_mib_s": 3,
+ "summary": {
+  "vram_idle": 18.44,
+  "vram_peak": 18.84,
+  "decode_tok_s": 49.3,
+  "decode_after_tok_s": 49.95,
+  "img_window_s": 8.3,
+  "img_full_s": 69.6,
+  "img_full_tokens": 3649,
+  "long_ctx_tokens": 20083,
+  "long_pp_tok_s": 259,
+  "correct": "3/3",
+  "refault_max_mib_s": 3
+ }
+}

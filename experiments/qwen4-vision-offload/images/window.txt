@@ -1,0 +1,10 @@
+Server settings
+
+  Host:          127.0.0.1
+  Port:          8081
+  Context size:  65536
+  Threads:       6
+  Model alias:   qwen4-35b-a3b
+  Cache type K:  q8_0
+
+  Last error: "slot 0: context shift disabled" at 14:22:07

@@ -1,0 +1,54 @@
+{
+ "label": "D-ncm23-projgpu",
+ "turns": [
+  {
+   "wall_s": 1.6,
+   "prompt_n": 1029,
+   "prompt_s": 1.1,
+   "gen_tok_s": 43.8,
+   "correct": true,
+   "image": "window.png"
+  },
+  {
+   "wall_s": 3.9,
+   "prompt_n": 3631,
+   "prompt_s": 3.2,
+   "gen_tok_s": 43.7,
+   "correct": true,
+   "image": "full.png"
+  },
+  {
+   "wall_s": 3.9,
+   "prompt_n": 3632,
+   "prompt_s": 3.3,
+   "gen_tok_s": 41.6,
+   "correct": true,
+   "image": "full2.png"
+  },
+  {
+   "wall_s": 4.0,
+   "prompt_n": 3634,
+   "prompt_s": 3.4,
+   "gen_tok_s": 40.0,
+   "correct": true,
+   "image": "full3.png"
+  },
+  {
+   "wall_s": 4.2,
+   "prompt_n": 3632,
+   "prompt_s": 3.5,
+   "gen_tok_s": 40.6,
+   "correct": true,
+   "image": "full4.png"
+  }
+ ],
+ "cold_all_five": {
+  "wall_s": 15.2,
+  "prompt_n": 15720,
+  "prompt_s": 14.4,
+  "gen_tok_s": 42.3,
+  "correct": true,
+  "text": "Build #8812 was in the second screenshot, and the host was db-west-2 in the last one."
+ },
+ "vram_peak_gib": 18.03
+}

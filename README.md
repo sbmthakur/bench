@@ -78,6 +78,12 @@ separated models. Its lead on `correct tasks/min` comes from never reasoning and
 tersely, not from better tool use. See the per-model reports for the full breakdown and the
 argument that exercise 13's pass criterion is itself questionable.
 
+## Experiments
+
+One-off investigations that aren't part of the benchmark suite:
+
+- [`experiments/qwen4-vision-offload/`](experiments/qwen4-vision-offload/): where to put Qwen4-35B-A3B's vision projector on a 20 GB GPU, and how many expert layers to move to the CPU to make room. Answer: projector on the GPU, 23 of 41 layers' experts on the CPU.
+
 ## Known limitations
 
 - **Exercises 6 and 7 are weak overcall traps.** They are general-knowledge questions with no
