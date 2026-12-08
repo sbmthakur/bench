@@ -85,6 +85,7 @@ One-off investigations that aren't part of the benchmark suite:
 - [`experiments/qwen4-vision-offload/`](experiments/qwen4-vision-offload/): where to put Qwen4-35B-A3B's vision projector on a 20 GB GPU, and how many expert layers to move to the CPU to make room. Answer: projector on the GPU, 23 of 41 layers' experts on the CPU.
 - [`experiments/llamacpp-mmap-eviction/`](experiments/llamacpp-mmap-eviction/): reproduction for an upstream llama.cpp report. With `--n-cpu-moe` and mmap, the default `--cache-ram` evicts the CPU-side experts on a RAM-tight machine; `--cache-ram 0` or `--load-mode none` fixes it.
 - [`experiments/llamacpp-scoreboard-7900xt/`](experiments/llamacpp-scoreboard-7900xt/): RX 7900 XT results for llama.cpp's ROCm and Vulkan scoreboards on a current build. 4–30% faster than the card's existing rows; the two backends are within about 3% of each other.
+- [`experiments/llamacpp-33241-radv-q-in-regs/`](experiments/llamacpp-33241-radv-q-in-regs/): Linux/RADV data for llama.cpp #33241. On a 7900 XT, `q_in_regs` (#31323) slows Vulkan prompt processing by 6% at 32K and 9% at 64K with quantized KV; f16 KV is unaffected.
 
 ## Known limitations
 
