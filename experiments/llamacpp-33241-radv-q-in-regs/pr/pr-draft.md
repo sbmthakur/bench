@@ -1,4 +1,4 @@
-<!-- draft PR for ggml-org/llama.cpp. not opened. open as DRAFT only. -->
+<!-- opened as draft 2026-12-08: https://github.com/ggml-org/llama.cpp/pull/34072 -->
 
 === branch ===
 vulkan-rdna3-q-in-regs (from aa16847d7, fork: sbmthakur/llama.cpp)
