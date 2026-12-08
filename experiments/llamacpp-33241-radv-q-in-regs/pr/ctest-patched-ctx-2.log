@@ -1,0 +1,607 @@
+Test project /home/shubham/workspace/evals/issue-33241/llama.cpp/build
+    Start 33: test-generate-models
+1/2 Test #33: test-generate-models .............   Passed    1.55 sec
+    Start 36: test-llama-context
+2/2 Test #36: test-llama-context ...............***Failed   13.45 sec
+models in parallel: 4, threads per model: 1
+Model                      baseline  seq_rm  state_load  cp_h  cp_d  cp_h_s  cp_d_s  rt    ps    rf    rot   frag  noalloc  comp_padding  rollback  rollback_bound  replay  shared  clear
+afmoe-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+apertus-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+arcee-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+arctic-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+baichuan-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+bailingmoe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+bailingmoe2-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+bailingmoe3-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+beam-moe.gguf              [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+bloom-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+chatglm-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+clover_moe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+codeshell-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+cogvlm-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+cohere2-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+cohere2moe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+command-r-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+dbrx-moe.gguf              [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+deci-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+deepseek-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+deepseek2-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+deepseek32-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+deepseek4-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;32mOK[0m            [1;31mFAIL[0m      [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+
+=== logs: deepseek4-moe.gguf (test-llama-context.deepseek4-moe.gguf.log) ===
+I prepare_tokens: no prompt provided, generating 100 random tokens
+I prepare_tokens: the input prompt is 100 tokens
+I baseline
+I generate_tokens: 60 105 77 98 109 19 24 103 21 14 1 60 42 103 13 6 
+I seq_rm
+I state_load
+D load_state_replay_last: loaded state with 100 tokens
+D generate_tokens_compare: step 0 nmse = 3.518408e-08
+D generate_tokens_compare: step 1 nmse = 1.100437e-07
+D generate_tokens_compare: step 2 nmse = 1.028603e-07
+D generate_tokens_compare: step 3 nmse = 8.189973e-08
+D generate_tokens_compare: step 4 nmse = 8.907553e-08
+D generate_tokens_compare: step 5 nmse = 9.946562e-08
+D generate_tokens_compare: step 6 nmse = 9.251935e-08
+D generate_tokens_compare: step 7 nmse = 8.403643e-08
+D generate_tokens_compare: step 8 nmse = 7.949025e-08
+D generate_tokens_compare: step 9 nmse = 8.696391e-08
+D generate_tokens_compare: step 10 nmse = 7.867606e-08
+D generate_tokens_compare: step 11 nmse = 9.158351e-08
+D generate_tokens_compare: step 12 nmse = 1.010532e-07
+D generate_tokens_compare: step 13 nmse = 1.446816e-07
+D generate_tokens_compare: step 14 nmse = 9.997768e-08
+D generate_tokens_compare: step 15 nmse = 1.109125e-07
+I generate_tokens_compare: 60 105 77 98 109 19 24 103 21 14 1 60 42 103 13 6 
+I cp_h
+I io path: host
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 118200 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 118200 bytes
+D generate_tokens_compare: step 0 nmse = 3.518408e-08
+D generate_tokens_compare: step 1 nmse = 2.270881e-07
+D generate_tokens_compare: step 2 nmse = 3.433199e-07
+D generate_tokens_compare: step 3 nmse = 1.982068e-07
+D generate_tokens_compare: step 4 nmse = 2.023264e-07
+D generate_tokens_compare: step 5 nmse = 2.087973e-07
+D generate_tokens_compare: step 6 nmse = 1.504095e-07
+D generate_tokens_compare: step 7 nmse = 1.255701e-07
+D generate_tokens_compare: step 8 nmse = 1.450053e-07
+D generate_tokens_compare: step 9 nmse = 1.058691e-07
+D generate_tokens_compare: step 10 nmse = 1.023855e-07
+D generate_tokens_compare: step 11 nmse = 9.175544e-08
+D generate_tokens_compare: step 12 nmse = 8.994863e-08
+D generate_tokens_compare: step 13 nmse = 8.645183e-08
+D generate_tokens_compare: step 14 nmse = 6.261442e-08
+D generate_tokens_compare: step 15 nmse = 7.904757e-08
+I generate_tokens_compare: 60 105 77 98 109 19 24 103 21 14 1 60 42 103 13 6 
+I cp_d
+I io path: device
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 2104 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 2104 bytes
+D generate_tokens_compare: step 0 nmse = 3.518408e-08
+D generate_tokens_compare: step 1 nmse = 2.270881e-07
+D generate_tokens_compare: step 2 nmse = 3.433199e-07
+D generate_tokens_compare: step 3 nmse = 1.982068e-07
+D generate_tokens_compare: step 4 nmse = 2.023264e-07
+D generate_tokens_compare: step 5 nmse = 2.087973e-07
+D generate_tokens_compare: step 6 nmse = 1.504095e-07
+D generate_tokens_compare: step 7 nmse = 1.255701e-07
+D generate_tokens_compare: step 8 nmse = 1.450053e-07
+D generate_tokens_compare: step 9 nmse = 1.058691e-07
+D generate_tokens_compare: step 10 nmse = 1.023855e-07
+D generate_tokens_compare: step 11 nmse = 9.175544e-08
+D generate_tokens_compare: step 12 nmse = 8.994863e-08
+D generate_tokens_compare: step 13 nmse = 8.645183e-08
+D generate_tokens_compare: step 14 nmse = 6.261442e-08
+D generate_tokens_compare: step 15 nmse = 7.904757e-08
+I generate_tokens_compare: 60 105 77 98 109 19 24 103 21 14 1 60 42 103 13 6 
+I cp_h_s
+I io path: host
+D run: seq 1 saved via host, 92240 bytes
+D run: seq 1 restored via host, 92240 bytes
+I cp_d_s
+I io path: device
+D run: seq 1 saved via device, 592 bytes
+D run: seq 1 restored via device, 592 bytes
+I rt
+I ps
+I run: partial 107224 -> 107224, full 112600 -> 118192
+I rf
+E state_read_data: mismatched key type (1 != -1, layer 2)
+E state_seq_set_data: error loading state: failed to restore kv cache
+D run: buffer: logits match (max diff = 0)
+E state_read_data: mismatched key type (1 != -1, layer 2)
+E llama_state_seq_load_file: error loading sequence state file: failed to restore kv cache
+D run: file: logits match (max diff = 0)
+E state_seq_set_data: error loading state: wrong sequence state magic
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: no device state stored for seq_id 3
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+D run: device: logits match (max diff = 0)
+I rot
+E state_read_data: incompatible key rotation (64 instead of 0)
+E state_seq_set_data: error loading state: failed to restore kv cache
+E set_seq_state: seq set data length 0 does not match expected length 90920
+I frag
+I run: processed the prompt on seq 0, 1, 2 (70 tokens each)
+I run: restored seq 1 into a fragmented cache, 114776 bytes
+I run: restored seq 1 continued identically to the reference, nmse 7.87359e-08
+I noalloc
+I comp_padding
+I rollback
+I (fill 0x00)
+I rollback failed: replay logits mismatch at position 6, nmse 0.000000
+I rollback_bound
+I (fill 0x00)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0x3e)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0xff)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I replay
+I (fill 0x00)
+I run: multi-seq split replay matched (max diff 0.000414222, nmse 1.96111e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I (fill 0x3e)
+I run: multi-seq split replay matched (max diff 0.000414222, nmse 1.96111e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I (fill 0xff)
+I run: multi-seq split replay matched (max diff 0.000414222, nmse 1.96111e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I shared
+I (fill 0x00)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0x3e)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0xff)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I clear
+I (fill 0x00)
+I (fill 0x3e)
+I (fill 0xff)
+deepseek41-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;32mOK[0m            [1;31mFAIL[0m      [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+
+=== logs: deepseek41-moe.gguf (test-llama-context.deepseek41-moe.gguf.log) ===
+I prepare_tokens: no prompt provided, generating 100 random tokens
+I prepare_tokens: the input prompt is 100 tokens
+I baseline
+I generate_tokens: 61 105 79 98 110 18 25 105 19 15 1 61 44 101 11 8 
+I seq_rm
+I state_load
+D load_state_replay_last: loaded state with 100 tokens
+D generate_tokens_compare: step 0 nmse = 1.633750e-08
+D generate_tokens_compare: step 1 nmse = 3.305466e-08
+D generate_tokens_compare: step 2 nmse = 7.415299e-08
+D generate_tokens_compare: step 3 nmse = 2.625048e-08
+D generate_tokens_compare: step 4 nmse = 1.791878e-08
+D generate_tokens_compare: step 5 nmse = 3.688623e-08
+D generate_tokens_compare: step 6 nmse = 5.180462e-08
+D generate_tokens_compare: step 7 nmse = 2.959795e-08
+D generate_tokens_compare: step 8 nmse = 7.180866e-08
+D generate_tokens_compare: step 9 nmse = 5.604963e-08
+D generate_tokens_compare: step 10 nmse = 3.469095e-08
+D generate_tokens_compare: step 11 nmse = 7.645813e-08
+D generate_tokens_compare: step 12 nmse = 1.128477e-07
+D generate_tokens_compare: step 13 nmse = 9.263806e-08
+D generate_tokens_compare: step 14 nmse = 5.486393e-08
+D generate_tokens_compare: step 15 nmse = 9.922908e-08
+I generate_tokens_compare: 61 105 79 98 110 18 25 105 19 15 1 61 44 101 11 8 
+I cp_h
+I io path: host
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 87332 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 87332 bytes
+D generate_tokens_compare: step 0 nmse = 1.633750e-08
+D generate_tokens_compare: step 1 nmse = 1.348361e-07
+D generate_tokens_compare: step 2 nmse = 1.598275e-07
+D generate_tokens_compare: step 3 nmse = 7.331406e-08
+D generate_tokens_compare: step 4 nmse = 1.239852e-07
+D generate_tokens_compare: step 5 nmse = 4.554260e-08
+D generate_tokens_compare: step 6 nmse = 1.073748e-07
+D generate_tokens_compare: step 7 nmse = 4.110289e-08
+D generate_tokens_compare: step 8 nmse = 1.198912e-07
+D generate_tokens_compare: step 9 nmse = 5.716845e-08
+D generate_tokens_compare: step 10 nmse = 4.945642e-08
+D generate_tokens_compare: step 11 nmse = 6.277147e-08
+D generate_tokens_compare: step 12 nmse = 7.143844e-08
+D generate_tokens_compare: step 13 nmse = 6.503685e-08
+D generate_tokens_compare: step 14 nmse = 3.428154e-08
+D generate_tokens_compare: step 15 nmse = 5.755168e-08
+I generate_tokens_compare: 61 105 79 98 110 18 25 105 19 15 1 61 44 101 11 8 
+I cp_d
+I io path: device
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 3620 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 3620 bytes
+D generate_tokens_compare: step 0 nmse = 1.633750e-08
+D generate_tokens_compare: step 1 nmse = 1.348361e-07
+D generate_tokens_compare: step 2 nmse = 1.598275e-07
+D generate_tokens_compare: step 3 nmse = 7.331406e-08
+D generate_tokens_compare: step 4 nmse = 1.239852e-07
+D generate_tokens_compare: step 5 nmse = 4.554260e-08
+D generate_tokens_compare: step 6 nmse = 1.073748e-07
+D generate_tokens_compare: step 7 nmse = 4.110289e-08
+D generate_tokens_compare: step 8 nmse = 1.198912e-07
+D generate_tokens_compare: step 9 nmse = 5.716845e-08
+D generate_tokens_compare: step 10 nmse = 4.945642e-08
+D generate_tokens_compare: step 11 nmse = 6.277147e-08
+D generate_tokens_compare: step 12 nmse = 7.143844e-08
+D generate_tokens_compare: step 13 nmse = 6.503685e-08
+D generate_tokens_compare: step 14 nmse = 3.428154e-08
+D generate_tokens_compare: step 15 nmse = 5.755168e-08
+I generate_tokens_compare: 61 105 79 98 110 18 25 105 19 15 1 61 44 101 11 8 
+I cp_h_s
+I io path: host
+D run: seq 1 saved via host, 5972 bytes
+D run: seq 1 restored via host, 5972 bytes
+I cp_d_s
+I io path: device
+D run: seq 1 saved via device, 596 bytes
+D run: seq 1 restored via device, 596 bytes
+I rt
+I ps
+I run: partial 27188 -> 27188, full 57324 -> 87324
+I rf
+E state_read_data: mismatched key type (1 != -1, layer 1)
+E state_seq_set_data: error loading state: failed to restore kv cache
+D run: buffer: logits match (max diff = 0)
+E state_read_data: mismatched key type (1 != -1, layer 1)
+E llama_state_seq_load_file: error loading sequence state file: failed to restore kv cache
+D run: file: logits match (max diff = 0)
+E state_seq_set_data: error loading state: wrong sequence state magic
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: no device state stored for seq_id 3
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+D run: device: logits match (max diff = 0)
+I rot
+E state_read_data: incompatible key rotation (64 instead of 0)
+E state_seq_set_data: error loading state: failed to restore kv cache
+E set_seq_state: seq set data length 0 does not match expected length 2640
+I frag
+I run: processed the prompt on seq 0, 1, 2 (70 tokens each)
+I run: restored seq 1 into a fragmented cache, 69340 bytes
+I run: restored seq 1 continued identically to the reference, nmse 7.11211e-08
+I noalloc
+I comp_padding
+W ~llama_context:    Vulkan0 compute buffer size of   5.1574 MiB, does not match expectation of   1.7514 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   5.1574 MiB, does not match expectation of   1.7514 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   5.1574 MiB, does not match expectation of   1.7514 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   5.1574 MiB, does not match expectation of   1.7514 MiB
+I rollback
+I (fill 0x00)
+I rollback failed: replay logits mismatch at position 6, nmse 0.000000
+I rollback_bound
+I (fill 0x00)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0x3e)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0xff)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I replay
+I (fill 0x00)
+I run: multi-seq split replay matched (max diff 0.000321865, nmse 2.21923e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+I (fill 0x3e)
+I run: multi-seq split replay matched (max diff 0.000321865, nmse 2.21923e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+I (fill 0xff)
+I run: multi-seq split replay matched (max diff 0.000321865, nmse 2.21923e-07)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+W ~llama_context:    Vulkan0 compute buffer size of   2.5792 MiB, does not match expectation of   0.9387 MiB
+I shared
+I (fill 0x00)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0x3e)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0xff)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I clear
+I (fill 0x00)
+I (fill 0x3e)
+I (fill 0xff)
+domynedge-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+dots1-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+dots3note-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+dream-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+ergo-moe.gguf              [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+ernie4_5-moe-moe.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+ernie4_5-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+exaone-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+exaone-moe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+exaone4-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+falcon-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+falcon-h1-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+flint-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gemma-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gemma2-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gemma3-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gemma4-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gemma4-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+glm-dsa-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+glm4-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+glm4moe-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+glm5-next-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;31mFAIL[0m      [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+
+=== logs: glm5-next-moe.gguf (test-llama-context.glm5-next-moe.gguf.log) ===
+I prepare_tokens: no prompt provided, generating 100 random tokens
+I prepare_tokens: the input prompt is 100 tokens
+I baseline
+I generate_tokens: 63 104 78 97 110 19 25 103 20 14 1 61 42 102 12 7 
+I seq_rm
+I state_load
+D load_state_replay_last: loaded state with 100 tokens
+D generate_tokens_compare: step 0 nmse = 0.000000e+00
+D generate_tokens_compare: step 1 nmse = 0.000000e+00
+D generate_tokens_compare: step 2 nmse = 0.000000e+00
+D generate_tokens_compare: step 3 nmse = 0.000000e+00
+D generate_tokens_compare: step 4 nmse = 0.000000e+00
+D generate_tokens_compare: step 5 nmse = 0.000000e+00
+D generate_tokens_compare: step 6 nmse = 0.000000e+00
+D generate_tokens_compare: step 7 nmse = 0.000000e+00
+D generate_tokens_compare: step 8 nmse = 0.000000e+00
+D generate_tokens_compare: step 9 nmse = 0.000000e+00
+D generate_tokens_compare: step 10 nmse = 0.000000e+00
+D generate_tokens_compare: step 11 nmse = 0.000000e+00
+D generate_tokens_compare: step 12 nmse = 0.000000e+00
+D generate_tokens_compare: step 13 nmse = 0.000000e+00
+D generate_tokens_compare: step 14 nmse = 0.000000e+00
+D generate_tokens_compare: step 15 nmse = 0.000000e+00
+I generate_tokens_compare: 63 104 78 97 110 19 25 103 20 14 1 61 42 102 12 7 
+I cp_h
+I io path: host
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 1304028 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 1304028 bytes
+D generate_tokens_compare: step 0 nmse = 0.000000e+00
+D generate_tokens_compare: step 1 nmse = 0.000000e+00
+D generate_tokens_compare: step 2 nmse = 0.000000e+00
+D generate_tokens_compare: step 3 nmse = 0.000000e+00
+D generate_tokens_compare: step 4 nmse = 0.000000e+00
+D generate_tokens_compare: step 5 nmse = 0.000000e+00
+D generate_tokens_compare: step 6 nmse = 0.000000e+00
+D generate_tokens_compare: step 7 nmse = 0.000000e+00
+D generate_tokens_compare: step 8 nmse = 0.000000e+00
+D generate_tokens_compare: step 9 nmse = 0.000000e+00
+D generate_tokens_compare: step 10 nmse = 0.000000e+00
+D generate_tokens_compare: step 11 nmse = 0.000000e+00
+D generate_tokens_compare: step 12 nmse = 0.000000e+00
+D generate_tokens_compare: step 13 nmse = 0.000000e+00
+D generate_tokens_compare: step 14 nmse = 0.000000e+00
+D generate_tokens_compare: step 15 nmse = 0.000000e+00
+I generate_tokens_compare: 63 104 78 97 110 19 25 103 20 14 1 61 42 102 12 7 
+I cp_d
+I io path: device
+D load_state_replay_last: loaded state with 100 tokens
+D run: seq 0 copied, 2524 bytes
+D run: kv cache cleared
+D run: seq 1 restored, 2524 bytes
+D generate_tokens_compare: step 0 nmse = 0.000000e+00
+D generate_tokens_compare: step 1 nmse = 0.000000e+00
+D generate_tokens_compare: step 2 nmse = 0.000000e+00
+D generate_tokens_compare: step 3 nmse = 0.000000e+00
+D generate_tokens_compare: step 4 nmse = 0.000000e+00
+D generate_tokens_compare: step 5 nmse = 0.000000e+00
+D generate_tokens_compare: step 6 nmse = 0.000000e+00
+D generate_tokens_compare: step 7 nmse = 0.000000e+00
+D generate_tokens_compare: step 8 nmse = 0.000000e+00
+D generate_tokens_compare: step 9 nmse = 0.000000e+00
+D generate_tokens_compare: step 10 nmse = 0.000000e+00
+D generate_tokens_compare: step 11 nmse = 0.000000e+00
+D generate_tokens_compare: step 12 nmse = 0.000000e+00
+D generate_tokens_compare: step 13 nmse = 0.000000e+00
+D generate_tokens_compare: step 14 nmse = 0.000000e+00
+D generate_tokens_compare: step 15 nmse = 0.000000e+00
+I generate_tokens_compare: 63 104 78 97 110 19 25 103 20 14 1 61 42 102 12 7 
+I cp_h_s
+I io path: host
+D run: seq 1 saved via host, 1127876 bytes
+D run: seq 1 restored via host, 1127876 bytes
+I cp_d_s
+I io path: device
+D run: seq 1 saved via device, 196 bytes
+D run: seq 1 restored via device, 196 bytes
+I rt
+I ps
+I run: partial 1122356 -> 1122356, full 1213228 -> 1304028
+I rf
+W llama_kv_cache: the V embeddings have different sizes across layers and FA is not enabled - padding V cache to 512
+E state_read_meta: not enough cells in kv cache
+E state_seq_set_data: error loading state: failed to restore kv cache
+D run: buffer: logits match (max diff = 0)
+E state_read_meta: not enough cells in kv cache
+E llama_state_seq_load_file: error loading sequence state file: failed to restore kv cache
+D run: file: logits match (max diff = 0)
+E state_seq_set_data: error loading state: wrong sequence state magic
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+E state_seq_set_data: error loading state: no device state stored for seq_id 3
+E state_seq_set_data: error loading state: unexpectedly reached end of buffer
+D run: device: logits match (max diff = 0)
+I rot
+E state_read_data: incompatible key rotation (512 instead of 0)
+E state_seq_set_data: error loading state: failed to restore kv cache
+E set_seq_state: seq set data length 0 does not match expected length 1123404
+I frag
+I run: processed the prompt on seq 0, 1, 2 (70 tokens each)
+I run: restored seq 1 into a fragmented cache, 1249548 bytes
+I run: restored seq 1 continued identically to the reference, nmse 0
+I noalloc
+I comp_padding
+I comp_padding skipped: requires DeepSeek V4 or V4.1
+I rollback
+I (fill 0x00)
+I rollback failed: replay logits mismatch at position 6, nmse 0.000000
+I rollback_bound
+I (fill 0x00)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0x3e)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I (fill 0xff)
+I run: rollback bounds hold for ubatches of 1, 2, 9 and 10 tokens
+I replay
+I (fill 0x00)
+I run: multi-seq split replay matched (max diff 1.80155e-05, nmse 1.59868e-09)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I (fill 0x3e)
+I run: multi-seq split replay matched (max diff 1.80155e-05, nmse 1.59868e-09)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I (fill 0xff)
+I run: multi-seq split replay matched (max diff 1.80155e-05, nmse 1.59868e-09)
+I run: seq-1-only decode is independent of seq 0 (max diff 0, nmse 0)
+I shared
+I (fill 0x00)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0x3e)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I (fill 0xff)
+I run: shared-seq decode succeeded (64 tokens after seq_cp)
+I clear
+I (fill 0x00)
+I (fill 0x3e)
+I (fill 0xff)
+gpt-oss-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gpt2-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+gptneox-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+granite-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+granite-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+granite_swa-dense.gguf     [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+granitehybrid-dense.gguf   [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+granitemoe-dense.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+granitemoe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+grok-moe.gguf              [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;33mSKIP[0m  [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+grovemoe-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hrm_text-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hunyuan-dense-dense.gguf   [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hunyuan-moe-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hunyuan_vl-dense.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hy_v3-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hy_v4-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+hy_v4_flash-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+inkling2-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+internlm2-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+jais-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+jais2-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+jamba-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+k2-horizon-dense.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+k2-horizon-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+kimi-k3-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+kimi-k31-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+kimi-linear-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;33mSKIP[0m  [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;32mOK[0m   
+kolibri1-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+laguna-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;33mSKIP[0m  [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+lfm2-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+lfm2moe-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+lfm3-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+limite-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+llada-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+llada-moe-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+llama-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+llama-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+llama4-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+maincoder-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+maion-coder-moe.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mamba-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+mamba2-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+maple-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mellum-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+metis16-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+mimo2-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minicpm-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minicpm-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minicpm3-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minicpm5_moe-moe.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minimax-01-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;33mSKIP[0m  [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;32mOK[0m   
+minimax-m2-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+minimax-m3-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mistral-large4-moe.gguf    [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mistral3-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mistral3-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mistral4-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+moshi-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+mpt-dense.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+muse-glimmer-dense.gguf    [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+muse-spark-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+nanbeige-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+nemotron-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+nemotron_h-dense.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+nemotron_h_moe-dense.gguf  [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+olmo-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+olmo2-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+olmoe-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+openelm-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+orion-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+paddleocr-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+pangu-embedded-dense.gguf  [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+phi2-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+phi3-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+phimoe-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+plamo-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+plamo2-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+plamo3-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+pockettts-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen-dense.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen2-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen2moe-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen2vl-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen3-dense.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen35-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+qwen35moe-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+qwen3moe-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen3next-moe.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+qwen3tts-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen3vl-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen3vlmoe-moe.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+qwen4exp-moe.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+raon1-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;32mOK[0m        [1;32mOK[0m              [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m   
+refact-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+refact-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+ricursive-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+rnd1-moe.gguf              [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+seed_oss-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+smallthinker-moe.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+smollm3-dense.gguf         [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+spark2_5-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+stablelm-dense.gguf        [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+starcoder-dense.gguf       [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+starcoder2-dense.gguf      [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+talkie-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+xing4_0-moe.gguf           [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+xverse-dense.gguf          [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;33mSKIP[0m    [1;33mSKIP[0m 
+zaya1-moe.gguf             [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+zonos3-moe.gguf            [1;32mOK[0m        [1;32mOK[0m      [1;32mOK[0m          [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m      [1;32mOK[0m      [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m    [1;32mOK[0m       [1;33mSKIP[0m          [1;33mSKIP[0m      [1;33mSKIP[0m            [1;33mSKIP[0m    [1;32mOK[0m      [1;32mOK[0m   
+0.13.435.870 I main: rot           154 passed, 2 skipped, 0 failed (of 156)
+0.13.435.871 I main: frag          154 passed, 2 skipped, 0 failed (of 156)
+0.13.435.871 I main: comp_padding  2 passed, 154 skipped, 0 failed (of 156)
+0.13.435.871 I main: rollback      14 passed, 139 skipped, 3 failed (of 156)
+0.13.435.872 I main: rollback_bound 17 passed, 139 skipped, 0 failed (of 156)
+0.13.435.872 I main: replay        17 passed, 139 skipped, 0 failed (of 156)
+0.13.435.872 I main: shared        27 passed, 129 skipped, 0 failed (of 156)
+0.13.435.873 I main: clear         29 passed, 127 skipped, 0 failed (of 156)
+0.13.435.873 I main: models: 153 passed, 3 failed (of 156)
+
+
+50% tests passed, 1 tests failed out of 2
+
+Label Time Summary:
+main behavior backend    =  15.01 sec*proc (2 tests)
+
+Total Test time (real) =  15.01 sec
+
+The following tests FAILED:
+	 36 - test-llama-context (Failed)                       main behavior backend
+Errors while running CTest

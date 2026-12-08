@@ -70,3 +70,14 @@ llama-bench -m Qwen3.8-27B-UD-Q4_K_M.gguf -ngl 99 -fa 1 -ctk q8_0 -ctv q4_0 -p 2
 ## Status
 
 Posted 2026-12-07: https://github.com/ggml-org/llama.cpp/issues/33241#issuecomment-7503916533 (text in [`comment.md`](comment.md)).
+
+## Fix branch
+
+Branch `vulkan-rdna3-q-in-regs` on https://github.com/sbmthakur/llama.cpp, based on master `aa16847d7`. Diff in [`pr/fix.patch`](pr/fix.patch); PR text (not opened) in [`pr/pr-draft.md`](pr/pr-draft.md). Files are in [`pr/`](pr/); the scripts expect the two source trees (`llama.cpp`, `llama.cpp-master`) next to them.
+
+1. **First version:** `q_in_regs` off on discrete RDNA3 (`AMD_RDNA3 && !uma`). `llama-bench` ([`run-pr.sh`](pr/run-pr.sh)) matched the toggle results.
+2. **`test-backend-ops perf` caught a regression** ([`run-perf.sh`](pr/run-perf.sh), [`compare-perf.py`](pr/compare-perf.py)). On the full FLASH_ATTN_EXT perf set the first version was 38-76% faster for head sizes 256, 512 and 576, but 20-21% slower for head size 64 with q8_0/q4_0 KV. f16 KV at 512/576 is affected too: the flip shader only covers head sizes up to 256.
+3. **Second version:** keep `q_in_regs` for `hsk <= 64`. Head size 64 is now within noise of master, the other gains stay ([`run-perf-v2.sh`](pr/run-perf-v2.sh)), and `llama-bench` is unchanged from the first version ([`run-pr-v2.sh`](pr/run-pr-v2.sh)): +6% at 32K, +10% at 64K with q8_0/q4_0 KV.
+4. **Checks on the second version:** FLASH_ATTN_EXT correctness 6050/6050, perplexity identical to master (5.9399). ctest was only run on the first version (21/22, the failure also on master).
+
+**Master hangs the full perf run.** In all three full runs, master stopped at the same point with a GPU compute ring timeout (the kernel reset only that queue). The next case, head size 512 at kv=65536 with nb=4096, takes 1.96 s per run on the fix, and master is about 1.5x slower at that size, so it likely just exceeds the GPU job timeout. Not confirmed, and not mentioned in the PR. The first full run used `--output csv`, which has no timings; its files are in `pr/logs-perf/csv-run1/`.
