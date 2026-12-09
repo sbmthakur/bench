@@ -37,3 +37,16 @@ Each configuration ran once, on this machine only. The `--cache-ram 0` run start
 - **Fixes:** `--cache-ram 0` stops the prompt cache from causing it. `--load-mode none` stops eviction altogether, because the experts move into a host buffer the kernel can't drop like cache.
 - **Cargo builds:** an earlier observation blamed a Rust build's cold file reads for the same slowdown. Reading a 4–8 GiB file, once or twice, didn't reproduce it, while holding 14 GiB of memory did. The build's memory use was most likely the trigger, so the script tests memory, not file reads.
 - **Background:** the original investigation is in [`report_qwen4-35b-a3b-UD-Q4_K_XL.md`](../../report_qwen4-35b-a3b-UD-Q4_K_XL.md).
+
+## Follow-up after the fixes
+
+The issue ([#33970](https://github.com/ggml-org/llama.cpp/issues/33970)) was closed after [#34101](https://github.com/ggml-org/llama.cpp/pull/34101) (fewer context checkpoints per cached prompt) and [#34106](https://github.com/ggml-org/llama.cpp/pull/34106) (macOS only) were merged; the maintainers' answer for this case was a smaller `--cache-ram`. Rechecked on 2026-12-08 with a local ROCm build of master `3b602ce5b`, the same server command and `repro.py prompts --n 60`, with the eval watchdog attached ([`rerun-master/`](rerun-master/)):
+
+| Run | Result | Log |
+|---|---|---|
+| `--cache-ram 4096` | 60 of 60 in 3.7 min; `MemAvailable` levels off at about 22 GiB; refaults mostly 15-40 MiB/s, a few slow requests (up to 12 s) | [`cram4096.log`](rerun-master/logs/cram4096.log) |
+| default `--cache-ram` | `MemAvailable` 25.8 -> 21.1 GiB over 18 requests, the same growth as on b12973; the watchdog stopped it after 1 min of refaults above 30 MiB/s | [`default.log`](rerun-master/logs/default.log) |
+
+- **The fixes don't change this case:** the prompts are single-turn, so each cached entry is the same size as before. It's the 8 GiB default budget on a 30 GB machine.
+- **The default run started right after the 4096 run,** so its early refaults were higher than in the original (50 vs 9 MiB/s on the first request). The memory growth doesn't depend on that.
+- **Reply to the issue:** posted 2026-12-08, https://github.com/ggml-org/llama.cpp/issues/33970#issuecomment-7536916543 (text in [`reply-draft.md`](rerun-master/reply-draft.md)).

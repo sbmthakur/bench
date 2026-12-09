@@ -1,0 +1,16 @@
+15:40:43 refault 37MiB/s swapin 0MiB/s avail 25605M health_fail 0
+15:40:53 refault 23MiB/s swapin 0MiB/s avail 24704M health_fail 0
+15:41:03 refault 24MiB/s swapin 0MiB/s avail 24184M health_fail 0
+15:41:13 refault 31MiB/s swapin 0MiB/s avail 23757M health_fail 0
+15:41:23 refault 40MiB/s swapin 0MiB/s avail 23362M health_fail 0
+15:41:33 refault 26MiB/s swapin 0MiB/s avail 22826M health_fail 0
+15:41:43 refault 41MiB/s swapin 0MiB/s avail 22635M health_fail 0
+15:41:53 refault 39MiB/s swapin 0MiB/s avail 22212M health_fail 0
+15:42:03 refault 6MiB/s swapin 0MiB/s avail 21786M health_fail 0
+15:42:13 refault 52MiB/s swapin 0MiB/s avail 21652M health_fail 0
+15:42:23 refault 53MiB/s swapin 1MiB/s avail 21678M health_fail 0
+15:42:33 refault 55MiB/s swapin 4MiB/s avail 21748M health_fail 0
+15:42:43 refault 50MiB/s swapin 0MiB/s avail 21751M health_fail 0
+15:42:53 refault 52MiB/s swapin 0MiB/s avail 21748M health_fail 0
+15:43:04 refault 46MiB/s swapin 106MiB/s avail 21754M health_fail 0
+15:43:04 WATCHDOG STOP: page-cache re-reads >30 MiB/s for 1 min

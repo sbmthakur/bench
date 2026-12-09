@@ -1,0 +1,24 @@
+15:36:47 refault 4MiB/s swapin 0MiB/s avail 25347M health_fail 0
+15:36:57 refault 0MiB/s swapin 0MiB/s avail 24553M health_fail 0
+15:37:07 refault 4MiB/s swapin 0MiB/s avail 23666M health_fail 0
+15:37:17 refault 12MiB/s swapin 0MiB/s avail 23178M health_fail 0
+15:37:28 refault 23MiB/s swapin 0MiB/s avail 22878M health_fail 0
+15:37:38 refault 22MiB/s swapin 0MiB/s avail 22756M health_fail 0
+15:37:48 refault 84MiB/s swapin 0MiB/s avail 22782M health_fail 0
+15:37:58 refault 121MiB/s swapin 0MiB/s avail 22513M health_fail 0
+15:38:08 refault 24MiB/s swapin 0MiB/s avail 22472M health_fail 0
+15:38:18 refault 17MiB/s swapin 0MiB/s avail 22654M health_fail 0
+15:38:28 refault 21MiB/s swapin 0MiB/s avail 22665M health_fail 0
+15:38:38 refault 21MiB/s swapin 2MiB/s avail 22535M health_fail 0
+15:38:48 refault 24MiB/s swapin 0MiB/s avail 22530M health_fail 0
+15:38:58 refault 20MiB/s swapin 0MiB/s avail 22523M health_fail 0
+15:39:08 refault 24MiB/s swapin 0MiB/s avail 22635M health_fail 0
+15:39:18 refault 22MiB/s swapin 0MiB/s avail 22646M health_fail 0
+15:39:28 refault 23MiB/s swapin 0MiB/s avail 22579M health_fail 0
+15:39:38 refault 19MiB/s swapin 0MiB/s avail 22775M health_fail 0
+15:39:48 refault 29MiB/s swapin 0MiB/s avail 22484M health_fail 0
+15:39:58 refault 64MiB/s swapin 0MiB/s avail 22432M health_fail 0
+15:40:08 refault 139MiB/s swapin 0MiB/s avail 22470M health_fail 0
+15:40:18 refault 27MiB/s swapin 0MiB/s avail 22505M health_fail 0
+15:40:28 refault 19MiB/s swapin 0MiB/s avail 22719M health_fail 0
+15:40:28 run finished, watchdog exiting
